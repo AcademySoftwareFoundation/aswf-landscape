@@ -177,31 +177,6 @@ landscape:
             logo: mrv2.svg
             crunchbase: https://www.crunchbase.com/organization/film-aura
           - item:
-            name: Open RV
-            homepage_url: https://aswf-openrv.readthedocs.io
-            repo_url: https://github.com/AcademySoftwareFoundation/OpenRV
-            logo: openrv.svg
-            crunchbase: https://www.crunchbase.com/organization/academy-software-foundation
-            extra:
-              artwork_url: https://artwork.aswf.io/projects/openrv/
-              parent_project: Open Review Initiative
-              slack_url: https://slack.aswf.io
-              blog_url: https://www.aswf.io/category/openrv/
-              chat_channel: '#ori-xstudio-discussion'
-              youtube_url: https://www.youtube.com/watch?v=i-YDIb2Bj_E&list=PL9dZxafYCWmzhmseHdGfZT4Q_2wJbeyuH
-          - item:
-            name: xSTUDIO
-            homepage_url: https://github.com/AcademySoftwareFoundation/xstudio
-            repo_url: https://github.com/AcademySoftwareFoundation/xstudio
-            logo: xstudio.svg
-            crunchbase: https://www.crunchbase.com/organization/academy-software-foundation
-            extra:
-              parent_project: Open Review Initiative
-              slack_url: https://slack.aswf.io
-              blog_url: https://www.aswf.io/category/xstudio/
-              chat_channel: '#ori-openrv-discussion'
-              youtube_url: https://www.youtube.com/watch?v=gydXcckrduA&list=PL9dZxafYCWmxemM-8SSOxigrbr5jvy1GJ&pp=sAgC
-          - item:
             name: tlRender
             homepage_url: https://github.com/darbyjohnston/tlRender
             repo_url: https://github.com/darbyjohnston/tlRender
@@ -1950,6 +1925,8 @@ landscape:
             homepage_url: https://github.com/AcademySoftwareFoundation/OpenRV
             logo: open_rv.svg
             description: Open RV is an image and sequence viewer for VFX and animation artists. Open RV is high-performant, hardware accelerated, and pipeline-friendly.
+            second_path:
+              - Imaging and Color / Display and Review
             project: sandbox
             repo_url: https://github.com/AcademySoftwareFoundation/OpenRV
             license: Apache-2.0
@@ -2010,6 +1987,8 @@ landscape:
             homepage_url: https://github.com/AcademySoftwareFoundation/xstudio
             logo: xstudio.svg
             description: xSTUDIO is a media playback and review application designed for professionals working in the film and TV post production industries, particularly the Visual Effects and Feature Animation sectors. xSTUDIO is focused on providing an intuitive, easy to use interface with a high performance playback engine at its core and C++ and Python APIs for pipeline integration and customisation for total flexibility.
+            second_path:
+              - Imaging and Color / Display and Review
             project: sandbox
             repo_url: https://github.com/AcademySoftwareFoundation/xstudio
             license: Apache-2.0
